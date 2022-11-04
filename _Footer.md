@@ -1,1 +1,0 @@
-&copy; Srikanth Tummala
